@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-y:auto;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+}
+.navbar
+{
+    position: sticky;
+    top: 0;
+    background-color: rgba(121, 105, 105, 0.534);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+.leftnav{
+    display: flex;
+    gap: 20px;
+}
+.leftnav>img:nth-child(1){
+    cursor: pointer;
+}
+.leftnav>img:nth-child(2){
+    width: 90px;
+}
+.centernav{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+}
+.centernav>img:nth-child(3){
+    cursor: pointer;
+}
+.centernav>input{
+    width: 50%;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 17px;
+    border: none;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.centernav:nth-child(3){
+    margin-left: 10px;
+
+}
+.rightnav{
+    display: flex;
+    gap: 20px;
+}
+.rightnav img:nth-child(3){
+    width: 30px;
+    border-radius:50%;
+}
+.rightnav>img{
+    cursor: pointer;
+}
+.ytpremium{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.ytdesc>h2{
+    text-align: center;
+    font-weight: 100;
+    font-size: 40px;
+}
+.detail{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    align-items: center;
+}
+.detail>button{
+    padding: 20px 15px;
+    border-radius: 20px;
+    width: 30%;
+    border: none;
+    font-weight: 700;
+    background-color: rgba(57, 165, 207, 0.829);
+    cursor: pointer;
+
+}
+.detail p:nth-child(2){
+    font-size: 30px;
+
+}
+.feature{
+    background-color: black;
+    color: white;
+    display: flex;
+    height: 40%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+.feature div:nth-child(1),.feature div:nth-child(2),.feature div:nth-child(3){
+    width: 20%;
+    height: 60%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.bg1{
+    background-image: url(bg1.jpeg);
+    height: 60%;
+    background-size: cover;
+}
+.bg1>div>h2{
+    font-size: 3em;
+    font-weight: lighter;
+    color: white;
+}
+.bg1>div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 200px 0px 0px 900px;
+}
+.bg1>div>p{
+    color: white;
+    font-size: 20px;
+    line-height: 30px;
+
+}
+.bg2{
+    background-image: url(bg2.jpeg);
+    height: 60%;
+    background-size: cover;
+}
+.bg2>div>h2{
+    font-size: 3em;
+    font-weight: lighter;
+    color: white;
+}
+.bg2>div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 200px 0px 0px 300px;
+}
+.bg2>div>p{
+    color: white;
+    font-size: 20px;
+    line-height: 30px;
+
+}
+.bg3{
+    background-image: url(bg3.jpeg);
+    height: 60%;
+    background-size: cover;
+}
+.bg3>div>h2{
+    font-size: 3em;
+    font-weight: lighter;
+    color: white;
+}
+.bg3>div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 200px 0px 0px 900px;
+}
+.bg3>div>p{
+    color: white;
+    font-size: 20px;
+    line-height: 30px;
+
+}
+.bg4{
+    background-image: url(bg4.jpeg);
+    height: 60%;
+    background-size: cover;
+}
+.bg4>div>h2{
+    font-size: 3em;
+    font-weight: lighter;
+    color: white;
+}
+.bg4>div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 200px 0px 0px 300px;
+}
+.bg4>div>p{
+    color: white;
+    font-size: 20px;
+    line-height: 30px;
+
+}
+.faq{
+    background-color: rgb(5, 4, 4);
+    height: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+.faqdetail{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.drop{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 200;
+}
+.faqdetail>p{
+    font-size: 40px;
+}
+hr{
+    opacity: 0.3;
+}
+.help>P{
+    font-size: 20px;
+    padding-right: 265px;
+}
+.help>p>span{
+    color: blue;
+}
+.drop>i{
+    cursor: pointer;
+}
+.help>p>span{
+    cursor: pointer;
+}
